@@ -649,9 +649,9 @@ dependencies = [
 
 [[package]]
 name = "diesel"
-version = "2.4.0"
+version = "2.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9824c36a57a17ece4c8883baed41dc3eb81b2b949364c174750acc462e19b5ec"
+checksum = "1ac315e5813dd853251e69c1606af087992f6018c73a9e9d19d3b75ff676d35e"
 dependencies = [
  "bigdecimal",
  "bitflags 2.4.0",
@@ -661,6 +661,7 @@ dependencies = [
  "downcast-rs",
  "ipnetwork",
  "itoa",
+ "jiff",
  "libc",
  "num-bigint",
  "num-integer",
@@ -686,9 +687,9 @@ dependencies = [
 
 [[package]]
 name = "diesel_derives"
-version = "2.4.0"
+version = "2.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "90c0b085880f70a6668dd2365040f4dd07aaf6ebe9e6b8626528efcb0553a780"
+checksum = "bc832d4506caa226aca5e05ac947428b5896643aa9105fa11ee1c716f2def476"
 dependencies = [
  "diesel_attribute_parser",
  "diesel_table_macro_syntax",
